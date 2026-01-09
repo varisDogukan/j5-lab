@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Johnny-Five LED Control</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <h1>LED Control</h1>
+
+    <div class="row">
+      <button id="auto">AUTO (Pot)</button>
+      <button id="manual">MANUAL (Slider)</button>
+      <span>Mode: <code id="mode">-</code></span>
+    </div>
+
+    <p>LED Brightness: <code id="ledb">0</code></p>
+
+    <div class="row">
+      <button id="on">ON</button>
+      <button id="off">OFF</button>
+    </div>
+
+    <div class="row">
+      <label for="b">Brightness</label>
+      <span id="val">0</span>
+    </div>
+    <input id="b" type="range" min="0" max="255" value="0" />
+
+    <hr />
+
+    <h2>Inputs</h2>
+    <p>Button: <code id="btn">-</code></p>
+    <p>Pot: <code id="pot">-</code></p>
+    <p>LDR: <code id="ldr">-</code></p>
+
+    <p>Socket status: <code id="st">connecting...</code></p>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="./client.js" defer></script>
+  </body>
+</html>
