@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "led": "node src/led/index.js",
-    "button-led": "node src/button_and_led/index.js",
-    "pot-led": "node src/potantiometer_and_led/index.js",
-    "socket-led": "node src/led-with-socketio/server.js"
+    "button-led": "node src/button-and-led/index.js",
+    "pot-led": "node src/potantiometer-and-led/index.js",
+    "socket-led": "cd src/led-with-socketIo && node server.js"
   },
   "imports": {
     "../utilities/*.js": "./src/utilities/*.js"
