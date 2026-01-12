@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Buzzer Feedback</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Buzzer Feedback</h1>
+
+      <section class="card">
+        <h2>Mode</h2>
+        <div class="row">
+          <button id="manual">MANUAL (Slider)</button>
+          <button id="auto">AUTO (LDR)</button>
+          <span>Current: <code id="mode">-</code></span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>LED</h2>
+        <div class="row">
+          <button id="on">ON</button>
+          <button id="off">OFF</button>
+        </div>
+
+        <div class="row">
+          <label for="b">Brightness</label>
+          <code id="bval">0</code>
+          <code id="bmode"></code>
+        </div>
+        <input id="b" type="range" min="0" max="255" value="0" />
+        <p>LED Brightness: <code id="ledb">0</code></p>
+      </section>
+
+      <section class="card">
+        <h2>Inputs</h2>
+        <p>Button: <code id="btn">-</code></p>
+        <p>Pot (A0): <code id="pot">-</code></p>
+        <p>LDR (A1): <code id="ldr">-</code></p>
+      </section>
+
+      <section class="card">
+        <h2>Alarm</h2>
+        <div class="row">
+          <button id="alarmToggle">Toggle Alarm</button>
+          <span>Enabled: <code id="alarmEnabled">-</code></span>
+          <span>In Dark: <code id="inDark">-</code></span>
+        </div>
+      </section>
+
+      <p class="muted">Socket: <code id="st">connecting...</code></p>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="./client.js"></script>
+  </body>
+</html>

@@ -3,13 +3,18 @@ import express from "express";
 import { Server } from "socket.io";
 import { initHardware } from "./hardware.js";
 import { clamp } from "../utilities/helper.js";
+import path from "path";
+import { fileURLToPath } from "url";
 
 // Setup
 const app = express();
 const server = http.createServer(app);
 const io = new Server(server);
 
-app.use(express.static("public"));
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const publicDir = path.join(__dirname, "public");
+app.use(express.static(publicDir));
 
 const PORT = process.env.PORT ?? 3000;
 
