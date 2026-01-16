@@ -8,7 +8,8 @@
     "button-led": "node src/button-and-led/index.js",
     "pot-led": "node src/potantiometer-and-led/index.js",
     "socket-led": "node src/led-with-socketIo/server.js",
-    "buzzer-feedback": "node src/buzzer-feedback/server.js"
+    "buzzer-feedback": "node src/buzzer-feedback/server.js",
+    "rgb-mood-light": "node src/rgb-mood-light/server.js"
   },
   "imports": {
     "../utilities/*.js": "./src/utilities/*.js"

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RGB Mood Light</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>RGB Mood Light</h1>
+
+      <section class="card">
+        <h2>Presets</h2>
+        <div class="row">
+          <button data-preset="red">Red</button>
+          <button data-preset="green">Green</button>
+          <button data-preset="blue">Blue</button>
+          <button data-preset="white">White</button>
+          <button data-preset="warm">Warm</button>
+          <button id="off">Off</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Manual RGB</h2>
+
+        <div class="meter">
+          <div id="preview" class="preview"></div>
+          <div class="vals">
+            <div>R: <code id="rv">0</code></div>
+            <div>G: <code id="gv">0</code></div>
+            <div>B: <code id="bv">0</code></div>
+          </div>
+        </div>
+
+        <label>Red</label>
+        <input id="r" type="range" min="0" max="255" value="0" />
+
+        <label>Green</label>
+        <input id="g" type="range" min="0" max="255" value="0" />
+
+        <label>Blue</label>
+        <input id="b" type="range" min="0" max="255" value="0" />
+      </section>
+
+      <section class="card">
+        <h2>Mode</h2>
+        <button onclick="socket.emit('mode:set','MANUAL')">MANUAL</button>
+        <button onclick="socket.emit('mode:set','AUTO_LDR')">AUTO</button>
+        <button id="hue">AUTO (Pot Hue + LDR Bright)</button>
+        <p>Mode: <code id="mode">-</code></p>
+        <p>Hue: <code id="hueVal">-</code></p>
+        <p>Brightness: <code id="brVal">-</code></p>
+        <p>Pot: <code id="potVal">-</code> | LDR: <code id="ldrVal">-</code></p>
+      </section>
+
+      <section class="card">
+        <p>Preset: <code id="presetName">-</code></p>
+      </section>
+
+      <p class="muted">Socket: <code id="st">connecting...</code></p>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="./client.js"></script>
+  </body>
+</html>

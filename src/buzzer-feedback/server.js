@@ -2,18 +2,13 @@ import http from "http";
 import express from "express";
 import { Server } from "socket.io";
 import { initHardware } from "./hardware.js";
-import { clamp } from "../utilities/helper.js";
-import path from "path";
-import { fileURLToPath } from "url";
+import { clamp, getPublicDir } from "../utilities/helper.js";
 
 const app = express();
 const server = http.createServer(app);
 const io = new Server(server);
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const publicDir = path.join(__dirname, "public");
-app.use(express.static(publicDir));
+app.use(express.static(getPublicDir(import.meta.url)));
 
 const PORT = process.env.PORT ?? 3000;
 
