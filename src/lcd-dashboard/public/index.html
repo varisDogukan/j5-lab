@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>LCD Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>LCD Dashboard</h1>
+
+      <section class="card">
+        <p>Current Page: <span id="uptimeSec"></span></p>
+        <code id="page">-</code>
+      </section>
+
+      <p class="muted">Socket: <code id="st">connecting...</code></p>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="./client.js"></script>
+  </body>
+</html>

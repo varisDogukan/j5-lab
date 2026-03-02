@@ -1,6 +1,6 @@
 import five from "johnny-five";
-import createBoard from "../utilities/create-board.js";
-import { clamp } from "../utilities/helper.js";
+import createBoard from "#utilities/create-board";
+import { clamp } from "#utilities/helper";
 
 // Module state
 let board;

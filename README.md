@@ -25,6 +25,7 @@ Johnny-Five + Arduino examples for basic IO and a Socket.IO web UI.
 | [potantiometer-and-led](src/potantiometer-and-led/README.md) | Pot ile LED brightness kontrolu.                    | `npm run pot-led`    | ![Circuit Diagram](./src/potantiometer-and-led/assets/circuit.png) | Pot A0, LED D11.            |
 | [led-with-socketIo](src/led-with-socketIo/README.md)         | Web UI + Socket.IO ile LED kontrolu, pot/LDR input. | `npm run socket-led` | ![Circuit Diagram](./src/led-with-socketIo/assets/circuit.png)     | UI: http://localhost:3000   |
 | [rgb-mood-light](src/rgb-mood-light/README.md)               | RGB mood light: manuel + auto LDR/HUE.              | `npm run rgb-mood-light` | ![Circuit Diagram](./src/rgb-mood-light/assets/circuit.png)        | UI: http://localhost:3000   |
+| [lcd-dashboard](src/lcd-dashboard/README.md)                 | I2C LCD uzerinde sayfa degisen mini dashboard.       | `npm run lcd-dashboard` | ![Circuit Diagram](./src/lcd-dashboard/assets/circuit.png)       | UI: http://localhost:3000   |
 
 ## Yeni ornek ekleme checklist'i
 

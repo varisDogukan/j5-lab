@@ -2,7 +2,7 @@ import http from "http";
 import express from "express";
 import { Server } from "socket.io";
 import { initHardware } from "./hardware.js";
-import { clamp, getPublicDir } from "../utilities/helper.js";
+import { clamp, getPublicDir } from "#utilities/helper";
 
 const app = express();
 const server = http.createServer(app);

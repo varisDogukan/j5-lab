@@ -9,15 +9,16 @@
     "pot-led": "node src/potantiometer-and-led/index.js",
     "socket-led": "node src/led-with-socketIo/server.js",
     "buzzer-feedback": "node src/buzzer-feedback/server.js",
-    "rgb-mood-light": "node src/rgb-mood-light/server.js"
+    "rgb-mood-light": "node src/rgb-mood-light/server.js",
+    "lcd-dashboard": "node src/lcd-dashboard/server.js"
   },
+  "type": "module",
   "imports": {
-    "../utilities/*.js": "./src/utilities/*.js"
+    "#utilities/*": "./src/utilities/*.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module",
   "dependencies": {
     "express": "^5.2.1",
     "johnny-five": "^2.1.0",

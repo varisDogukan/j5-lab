@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #0b0b0f;
+  color: #e7e7ee;
+}
+
+.wrap {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card {
+  background: #12121a;
+  border: 1px solid #23233a;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 14px 0;
+}
+
+code {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #0f0f16;
+  border: 1px solid #2b2b45;
+}
+
+.muted {
+  opacity: 0.8;
+}
